@@ -45,6 +45,16 @@ Mettre la carte SD dans la carte orangePI. La brancher ...et l'installation s'es
 login: root, mot magique: 1234 -> changement: p...4
 Nouveau compte p...r, p...4
 
+ 
+
+Changer l'adresse du serveur apt.armbian.com dans _/etc/apt/sources.list.d/armbian.list_
+http://apt.armbian.com -> **https://apt.armbian.com**  
+
+Mise à jour globale:
+apt-get update
+apt-get upgrade
+
+
 Installation clavier français: 
 
 sudo loadkeys fr 
@@ -53,9 +63,7 @@ sudo dpkg-reconfigure console-data (=> fr-latin9)
 
 nmtui-connect
 
-Mise à jour globale:
-apt-get update
-apt-get upgrade
+
 
 ## Cloture
 
