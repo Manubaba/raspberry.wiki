@@ -45,7 +45,8 @@ Mettre la carte SD dans la carte orangePI. La brancher ...et l'installation s'es
 login: root, mot magique: 1234 -> changement: p...4
 Nouveau compte p...r, p...4
 
- 
+Obtention du wifi:
+nmtui-connect 
 
 Changer l'adresse du serveur apt.armbian.com dans _/etc/apt/sources.list.d/armbian.list_
 http://apt.armbian.com -> **https://apt.armbian.com**  
