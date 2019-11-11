@@ -23,4 +23,21 @@ Armbian pour orangePI+ 2 : https://www.armbian.com/orange-pi-plus-2/
 * Orange Pi Plus  User Manual  <Version: V0.9 >: http://www.esys.ir/images/img_Item/836/Files/OrangePi_Plus_user_manual_v0.9.pdfnmcli -a d wifi connect
 
 
+### Téléchargement du système
+
 Archive téléchargée: https://dl.armbian.com/orangepiplus/Debian_buster_next.7z
+
+win32diskimager/ depuis https://sourceforge.net/projects/win32diskimager/?source=typ_redirect
+
+![](https://user-images.githubusercontent.com/57635403/68611033-782e9100-04b9-11ea-94aa-29d0e812b68c.png)
+
+
+Lecture de l'image et écriture dans la carte SD (formatée avant) => message "ecriture réussie"
+
+Image chargée dans win32diskimager: Armbian_5.91_Orangepiplus_Debian_buster_next_4.19.59
+
+![](https://user-images.githubusercontent.com/57635403/68611451-6c8f9a00-04ba-11ea-896c-31e4545c77f6.png)
+
+Mettre la carte SD dans la carte orangePI. La brancher ...et l'installation s'est faite en 2 minutes
+            avoir la capacité mémoire de la carte SD:  sudo fs_resize
+        avoir le wifi: sudo nmcli -a d wifi connect (nom du réseau et mot de passe)
