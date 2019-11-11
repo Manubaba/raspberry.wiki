@@ -74,3 +74,8 @@ sudo shutdown –h now
 
             avoir la capacité mémoire de la carte SD:  sudo fs_resize
         avoir le wifi: sudo nmcli -a d wifi connect (nom du réseau et mot de passe)
+
+## Ecran 3.5 inch RPI
+
+https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)#Driver
+https://forum.armbian.com/topic/7119-guide-how-to-configure-tft-display-touchscreen-on-orange-pi-pc-mainline-kernel/
