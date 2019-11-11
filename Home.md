@@ -57,12 +57,10 @@ apt-get upgrade
 
 
 Installation clavier français: 
+dpkg-reconfigure keyboard-configuration
 
-sudo loadkeys fr 
--> mieux:
-sudo dpkg-reconfigure console-data (=> fr-latin9)
+puis su reboot !
 
-nmtui-connect
 
 
 
