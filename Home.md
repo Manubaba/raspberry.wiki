@@ -39,5 +39,31 @@ Image chargée dans win32diskimager: Armbian_5.91_Orangepiplus_Debian_buster_nex
 ![](https://user-images.githubusercontent.com/57635403/68611451-6c8f9a00-04ba-11ea-896c-31e4545c77f6.png)
 
 Mettre la carte SD dans la carte orangePI. La brancher ...et l'installation s'est faite en 2 minutes
+
+## premieres commande de configuration
+
+login: root, mot magique: 1234 -> changement: p...4
+Nouveau compte p...r, p...4
+
+Installation clavier français: 
+
+sudo loadkeys fr 
+-> mieux:
+sudo dpkg-reconfigure console-data (=> fr-latin9)
+
+nmtui-connect
+
+Mise à jour globale:
+apt-get update
+apt-get upgrade
+
+## Cloture
+
+sudo halt　
+
+ou 
+
+sudo shutdown –h now
+
             avoir la capacité mémoire de la carte SD:  sudo fs_resize
         avoir le wifi: sudo nmcli -a d wifi connect (nom du réseau et mot de passe)
