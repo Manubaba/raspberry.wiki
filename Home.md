@@ -25,7 +25,9 @@ Armbian pour orangePI+ 2 : https://www.armbian.com/orange-pi-plus-2/
 
 ### Téléchargement du système
 
-Archive téléchargée: https://dl.armbian.com/orangepiplus/Debian_buster_next.7z
+Archive téléchargée: https://dl.armbian.com/orangepiplus/Ubuntu_xenial_default_desktop.7z
+
+(Console: https://dl.armbian.com/orangepiplus/Debian_buster_next.7z)
 
 win32diskimager/ depuis https://sourceforge.net/projects/win32diskimager/?source=typ_redirect
 
